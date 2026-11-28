@@ -13,7 +13,7 @@ Currently working on **webserv** – a C++ HTTP server built with sockets and ep
 - **cub3d** – A raycasting 3D engine in C, written with pretty efficient code
 - **minishell** – A Unix shell recreation with all its complexities (parsing, pipes, redirections, signals, process management)
 - **philosophers** – Dining philosophers problem, very efficient multithreading implementation exploring concurrency concepts
-- **42-common-core** – My coding beginnings at 42 (with pretty imperfect beginner code) – you can clearly see the evolution and improvement over time
+- **42-common-core** – My coding beginnings at 42 (with beginner code) – you can clearly see the evolution and improvement over time
   - Includes **so_long** (a playable 2D game), **push_swap** (a sorting algorithm you can test – still needs a little fix), **pipex**, **libft**, **get_next_line** and **ft_printf**
 
 ### 🔮 Upcoming
